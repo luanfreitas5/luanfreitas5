@@ -1,0 +1,13 @@
+# CITATION.cff (raiz de cada repo de pesquisa) — o GitHub passa a mostrar "Cite this repository"
+cff-version: 1.2.0
+message: "Se você usar este trabalho, cite-o como abaixo."
+title: "Benchmark de análise de sentimento em português"
+authors:
+  - family-names: Freitas
+    given-names: Luan
+    orcid: "https://orcid.org/0009-0003-0285-0738"
+version: 1.0.0
+date-released: 2026-10-24
+license: MIT
+abstract: "Este repositório contém o código e os dados para o benchmark de análise de sentimento em português."
+repository-code: "https://github.com/luanfreitas5/sentimento-ptbr-benchmark"
