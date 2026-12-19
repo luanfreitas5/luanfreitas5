@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <sub>11 projetos ponta a ponta · resultados com baseline, IC 95% quando aplicável e limitações declaradas (⚠️) · 48 skills open source para Claude Code</sub>
+  <sub>11 projetos ponta a ponta · resultados com baseline, IC 95% quando aplicável e limitações declaradas (⚠️) · 78 skills open source para Claude Code</sub>
 </p>
 
 <p align="center">
@@ -61,7 +61,7 @@ flowchart LR
 
 | Projeto | O que é | Stack principal |
 |---|---|---|
-| **[🧪 ds-skills](https://github.com/luanfreitas5/ds-skills)** | Coleção de 48 *skills* para Claude Code que levam agentes de IA ao padrão de um cientista de dados sênior: avaliação estatisticamente correta, dados validados, reprodutibilidade e IA responsável (LGPD, fairness) | `Claude Code` `Python` `Markdown` |
+| **[🧪 ds-skills](https://github.com/luanfreitas5/ds-skills)** | Coleção de 78 *skills* para Claude Code que levam agentes de IA ao padrão de um cientista de dados sênior: avaliação estatisticamente correta, dados validados, reprodutibilidade e IA responsável (LGPD, fairness) | `Claude Code` `Python` `Markdown` |
 
 ## 🚀 Projetos em destaque
 
